@@ -1,0 +1,29 @@
+/* ============================================= */
+/*              Images                           */
+/* ============================================= */
+
+.img-avatar {
+    @include img;
+    margin-top: 10px;
+    max-width: 100%; 
+    max-height: 100%;
+}
+
+.img-frame {
+    @include img;
+    margin-top: 10px;
+    max-width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+}
+
+// There is an error in the sample CSS file.
+// In the media queries, it calls for a .logo class, but it does not exist in the HTML.
+// I changed it so it correctly targets the .img-logo.
+.img-logo {
+    @include img;
+    @include mq-m{
+        margin-left: initial;
+        margin-right: initial;
+    }
+}

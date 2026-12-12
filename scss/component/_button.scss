@@ -1,0 +1,54 @@
+/* ============================================= */
+/*              Buttons                          */
+/* ============================================= */
+
+.btn {
+    margin-top: 15px;
+    width: 100%;
+    color: $btn-color;
+    border: none;
+    padding: 10px 0;
+    text-transform: uppercase;
+    border-radius: 5px;
+    @media (min-width: $brk-m) {
+        padding: 10px 30px;
+        & + & {
+            margin-left: 10px;
+        }
+    }
+}
+
+.default {
+  background-color: $btn-color-default;
+  &:hover {
+    background-color: $btn-color-default-hvr;
+  }
+}
+
+.error {
+  background-color: $btn-color-error;
+  &:hover {
+    background-color: $btn-color-error-hvr;
+  }
+}
+
+.info {
+  background-color: $btn-color-info;
+  &:hover {
+    background-color: $btn-color-info-hvr;
+  }
+}
+
+.success {
+  background-color: $btn-color-success;
+  &:hover {
+    background-color: $btn-color-success-hvr;
+  }
+}
+
+.warning {
+  background-color: $btn-color-warning;
+  &:hover {
+    background-color: $btn-color-warning-hvr;
+  }
+}

@@ -1,0 +1,38 @@
+//---------------------------------
+// Fonts
+//---------------------------------
+$font-base: 'Lato', sans-serif;
+
+//---------------------------------
+// Colors
+//---------------------------------
+// Text Colors
+$txt-color-base: #777;
+$txt-color-link: #51ddfc;
+$txt-color-link-hvr: #fff;
+$txt-color-headline-prim: #58e1c1;
+$txt-color-headline-sec: #777;
+
+// Button Colors
+$btn-color: #fff;
+$btn-color-default: #51ddfc;
+$btn-color-default-hvr: lighten($btn-color-default, 25%);
+$btn-color-error: #e4757a;
+$btn-color-error-hvr: lighten($btn-color-error, 25%);
+$btn-color-info: #927bc1;
+$btn-color-info-hvr: lighten($btn-color-info, 25%);
+$btn-color-success: #63cc82;
+$btn-color-success-hvr: lighten($btn-color-success, 25%);
+$btn-color-warning: #fd7856;
+$btn-color-warning-hvr: lighten($btn-color-warning, 25%);
+
+// Border Colors
+$brd-color: #58e1c1;
+
+// Background Colors
+$bg-color-link: #58e1c1;
+
+//---------------------------------
+// Breakpoints
+//---------------------------------
+$brk-m: 768px;
