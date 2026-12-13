@@ -459,6 +459,14 @@ a {
   }
 }
 
+@media (min-width: 768px) {
+  .centered {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 [class^=col] {
   margin-top: 10px;
   flex-basis: 100%;
@@ -568,14 +576,6 @@ a {
     flex-basis: 100%;
   }
 }
-@media (min-width: 768px) {
-  .centered {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
 /* ============================================= */
 /*              Navigation                       */
 /* ============================================= */

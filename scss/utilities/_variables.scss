@@ -1,7 +1,15 @@
 //---------------------------------
 // Fonts
 //---------------------------------
+// Fonts
 $font-base: 'Lato', sans-serif;
+
+// Font Weights
+$font-weight-prim: 700;
+$font-weight-sec: 300;
+
+// Line Heights
+$ln-hgt-p: 1.45em;
 
 //---------------------------------
 // Colors
@@ -31,6 +39,32 @@ $brd-color: #58e1c1;
 
 // Background Colors
 $bg-color-link: #58e1c1;
+
+//---------------------------------
+// Sizings
+//---------------------------------
+// Widths
+$mx-wdth-avatar: 100%;
+
+// Heights
+$mx-hght-avatar: 100%;
+
+//---------------------------------
+// Flex Basis
+//---------------------------------
+// Grid
+$flx-bss-col1: 8.33%;
+$flx-bss-col2: 16.67%;
+$flx-bss-col3: 25.00%;
+$flx-bss-col4: 33.33%;
+$flx-bss-col5: 41.67%;
+$flx-bss-col6: 50.00%;
+$flx-bss-col7: 58.33%;
+$flx-bss-col8: 66.67%;
+$flx-bss-col9: 75.00%;
+$flx-bss-col10: 83.33%;
+$flx-bss-col11: 91.67%;
+$flx-bss-col12: 100%;
 
 //---------------------------------
 // Breakpoints

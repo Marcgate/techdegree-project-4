@@ -21,21 +21,29 @@
     }
 }
 
+.centered {
+  @include mq-m{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 [class^=col] {
-    margin-top: 10px;
-    flex-basis: 100%;
-    min-height: 25px;
-    padding: 10px;
-    border-radius: 5px;
-    @include mq-m{
-        display: flex;
-        justify-content: center;
-        margin-top: 0;
-        align-items: center;
-        & + & {
-            margin-left: 10px;
-        }
-    }
+  margin-top: 10px;
+  flex-basis: 100%;
+  min-height: 25px;
+  padding: 10px;
+  border-radius: 5px;
+  @include mq-m{
+      display: flex;
+      justify-content: center;
+      margin-top: 0;
+      align-items: center;
+      & + & {
+        margin-left: 10px;
+      }
+  }
 }
 
 .theme.col-1 {
@@ -91,59 +99,51 @@
 }
 
 @include mq-m{
-    .col-1 {
-  flex-basis: 8.33%;
+.col-1 {
+  flex-basis: $flx-bss-col1;
 }
 
 .col-2 {
-  flex-basis: 16.67%;
+  flex-basis: $flx-bss-col2;
 }
 
 .col-3 {
-  flex-basis: 25.00%;
+  flex-basis: $flx-bss-col3;
 }
 
 .col-4 {
-  flex-basis: 33.33%;
+  flex-basis: $flx-bss-col4;
 }
 
 .col-5 {
-  flex-basis: 41.67%;
+  flex-basis: $flx-bss-col5;
 }
 
 .col-6 {
-  flex-basis: 50.00%;
+  flex-basis: $flx-bss-col6;
 }
 
 .col-7 {
-  flex-basis: 58.33%;
+  flex-basis: $flx-bss-col7;
 }
 
 .col-8 {
-  flex-basis: 66.67%;
+  flex-basis: $flx-bss-col8;
 }
 
 .col-9 {
-  flex-basis: 75.00%
+  flex-basis: $flx-bss-col9
 }
 
 .col-10 {
-  flex-basis: 83.33%;
+  flex-basis: $flx-bss-col10;
 }
 
 .col-11 {
-  flex-basis: 91.67%;
+  flex-basis: $flx-bss-col11;
 }
 
 .col-12 {
-  flex-basis: 100%;
+  flex-basis: $flx-bss-col12;
 }
-}
-
-.centered {
-    @include mq-m{
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-    }
 }
